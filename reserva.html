@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reserva</title>
+</head>
+<body>
+    <h1>Haga aqui su reserva</h1>
+    <form action="procesareserva.php" procesareserva.php>
+        <fieldset>
+        <legend>Datos personales</legend>
+            <p>
+                <label for="nom">Nombre:</label>
+                <input autofocus required type="text" maxlength="100" name="name" id="nom">
+            </p>
+            <p>
+                <label for="ape">Apellidos:</label>
+                <input required type="text" maxlength="100" name="surname" id="ape">
+            </p>
+            <p>
+                <Label for="DNI">DNI</Label>
+                <input type="text" maxlength="10" id="DNI" name="DNI" required placeholder="DNI con letra">
+            </p>
+        </fieldset>
+        <fieldset>
+        <legend>Datos de su estancia</legend>
+        <p><strong>Tamaño de la habitación</strong></p>
+            <p>
+                <label for="single">Individual</label>
+                <input type="radio" id="single" checked value="S" name="habitacion">
+            </p>
+            <p>
+                <label for="double">Doble</label>
+                <input type="radio" id="double" value="D" name="habitacion">
+            </p>
+            <p>
+                <label for="triple">Triple</label>
+                <input type="radio" id="triple" value="T" name="habitacion">
+            </p>
+            <p><strong>Número de personas</strong></p>
+            <select name="pers" id="pers">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select>
+            <p>
+                <label for="pets">Llevo mascostas</label>
+                <input type="checkbox" name="pets" id="pets">
+            </p>
+            <p><strong>Check-in</strong></p>
+            <p>
+                Fecha de llegada
+                <input type="date">
+                Hora de llegada 
+                <input type="time">
+            </p>
+        </fieldset>
+        <p>
+        <input type="submit" value="Enviar">
+        <input type="reset" name="" value="Resetear formulario">
+    </p>
+    </form>
+    <a href="index.html"><input type="button" value="Volver"></a>
+</body>
+</html>
